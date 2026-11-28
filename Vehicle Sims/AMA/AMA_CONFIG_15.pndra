@@ -121,7 +121,7 @@ WindDirection=0
 CylinderRadius=17
 
 [Launch]
-RailLength=15
+RailLength=30
 Angle=89.045000000000002
 Heading=71
 Coast=14.939
@@ -164,7 +164,7 @@ Product90=0
 MotorOffset=3.5
 
 [MonteCarlo]
-Runs=0
+Runs=64
 FailWhen=lock-in = true; resonance = true; lockout = true; Max angle of attack > 2
 ToleranceSweep=false
 AngleStd=0.5

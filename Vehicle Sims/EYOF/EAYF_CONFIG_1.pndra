@@ -101,7 +101,7 @@ WindDirection=0
 CylinderRadius=7
 
 [Launch]
-RailLength=14.999999999999998
+RailLength=40
 Angle=90
 Heading=0
 Coast=10
@@ -128,7 +128,7 @@ Mass=13.5
 CG=42
 Inertia=4985.1719999999996
 RollInertia=37.744
-CgOffset=0.5
+CgOffset=0.0050000000000000001
 ProductFin1=0.60099999999999998
 Product90=0.94358799999999998
 MotorOffset=2.6000000000000001
@@ -139,12 +139,12 @@ CG=67
 Inertia=19078
 RollInertia=63.649999999999991
 CgOffset=0.014800000000000001
-ProductFin1=1.105
-Product90=21.917000000000002
+ProductFin1=0.93600000000000005
+Product90=1.6879999999999999
 MotorOffset=3.4399999999999999
 
 [MonteCarlo]
-Runs=0
+Runs=32
 FailWhen=lock-in = true; resonance = true; lockout = true
 ToleranceSweep=false
 AngleStd=0.5
@@ -161,8 +161,8 @@ SustainerThrustOffsetStd=0.10000000000000001
 BoosterThrustOffsetStd=0.20000000000000001
 SustainerCgOffsetStd=0.01
 BoosterCgOffsetStd=0.02
-SustainerProductStd=0.050000000000000003
-BoosterProductStd=0.050000000000000003
+SustainerProductStd=0.10000000000000001
+BoosterProductStd=0.10000000000000001
 WindSpeedStd=0
 WindDirectionStd=0
 WindDays=7
