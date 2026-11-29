@@ -1,0 +1,123 @@
+PANDORA - AMA_SINGLE_STAGE
+
+  Run                 2026-11-28 23:41, 64 Monte Carlo runs
+  Launch mass         8.407 kg, CG 1.09 m from the nose tip
+  Min static margin   3.75 cal (while loaded)
+  Nose radius         0.00254 m (for heating)
+
+FAILURE CONDITIONS
+------------------------------------------------------------------------------------------------------------
+  Nominal flight                          passes
+  Monte Carlo                             0 of 64 runs fail (0.0%)
+  Roll lock-in                               0 runs   
+  Resonance                                  0 runs   
+  Lockout at ignition                        0 runs   
+  Max angle of attack > 2                    0 runs   
+  Launch cylinder, 17 nmi                 the nominal flight lands inside; 64 of 64 Monte Carlo runs land inside
+
+                                  unit   nominal      mean       std   95% low  95% high       min       max
+LAUNCH
+------------------------------------------------------------------------------------------------------------
+  Rail exit speed                  m/s     61.71     61.77    0.6587     60.47     63.08     60.28     63.15
+  Rail exit AoA                    deg     2.189     1.482     1.072   -0.6349     3.600   0.09159     3.877
+  Forecast gust                    m/s     2.400     2.569     2.305    -1.983     7.121    0.3000     7.900
+  Rail exit AoA in gust            deg     2.226     2.376     2.121    -1.814     6.566    0.2722     7.350
+ASCENT
+------------------------------------------------------------------------------------------------------------
+  Apogee                             m    14,114    14,109     455.9    13,208    15,009    12,922    15,236
+  Time to apogee                     s     41.70     41.65    0.7178     40.23     43.06     39.73     43.45
+  Max speed                        m/s     1,458     1,462     33.91     1,395     1,528     1,389     1,534
+  Max Mach                                 4.372     4.384    0.1042     4.178     4.589     4.161     4.607
+  Max acceleration                   g     109.8     110.1     2.657     104.9     115.4     104.5     115.8
+  Max dynamic pressure             kPa     945.2     950.1     40.28     870.6     1,030     865.2     1,037
+STABILITY
+------------------------------------------------------------------------------------------------------------
+  Max angle of attack              deg    0.2304    0.5089    0.2101   0.09385    0.9240    0.1134    0.9478
+  Max AoA after burnout            deg   0.01451   0.04777   0.02491 -0.001440   0.09697         0    0.1144
+  Max roll rate                  rev/s   0.05690     1.626     1.126   -0.5971     3.850    0.1455     4.562
+  Roll-pitch crossings                         0         0         0         0         0         0         0
+  Resonance time                     s         -         -         -         -         -         -         -
+  Resonance altitude                 m         -         -         -         -         -         -         -
+  AoA rise at resonance            deg         -         -         -         -         -         -         -
+  Roll lock-in held                  s         0         0         0         0         0         0         0
+  Lock-in starts                     s         -         -         -         -         -         -         -
+HEATING AND VIBRATION
+------------------------------------------------------------------------------------------------------------
+  Peak heat flux                  W/m²10,062,10910,152,781   681,279 8,807,10711,498,455 8,743,86211,669,632
+  Heat load                       J/m²27,395,73427,622,818 1,798,89724,069,60631,176,03023,448,54531,544,206
+  Peak thrust vibration           Grms     19.97     19.81     1.000     17.84     21.79     17.14     21.18
+  Peak thrust vibration at           s     1.400     1.400         0     1.400     1.400     1.400     1.400
+  Peak lateral vibration          Grms     19.96     19.80     1.000     17.83     21.78     17.13     21.17
+  Peak lateral vibration at          s     1.400     1.400         0     1.400     1.400     1.400     1.400
+RECOVERY
+------------------------------------------------------------------------------------------------------------
+  Flight time                        s     282.7     282.8     4.992     272.9     292.6     272.0     294.2
+  Landing distance                  km     4.939     3.619     2.014   -0.3602     7.598    0.4880     9.308
+  Landing east                      km     4.011     2.801     2.258    -1.659     7.262    -1.491     8.336
+  Landing north                     km     2.881    0.8229     1.897    -2.925     4.571    -3.421     4.861
+  Impact speed                     m/s     10.18     10.10    0.2457     9.618     10.59     9.816     10.84
+  Angles of attack are while loaded, launch to apogee: dynamic pressure above 5% of its peak.
+  mean, std and 95% are over the 64 flown runs; 95% low and high is the prediction interval, mean -/+ z s sqrt(1 + 1/N),
+  z = 1.960, assuming a normal spread; min and max are each row's own lowest and highest run.
+
+MONTE CARLO
+------------------------------------------------------------------------------------------------------------
+  Roll lock-in: 0 of 64 runs
+  Resonance (AoA up 1 deg or more at a roll-pitch crossing): 0 of 64 runs
+
+TOLERANCES
+------------------------------------------------------------------------------------------------------------
+  A flight fails on any failure condition; allowed is the largest size before failures rise 5 points
+  or more, binomial test over runs binned by that size.
+  Monte Carlo: 0 of 64 runs fail (0 Roll lock-in, 0 Resonance, 0 Lockout at ignition, 0 Max angle of attack > 2; 0 spin up through the pitch frequency)
+  0 of the failures lie in no misalignment's bad range (the other dispersions)
+                                      allowed    clean again  largest drawn   r AoA
+  Sustainer fin cant                no effect              -     0.1108 deg   -0.07
+  Sustainer fin alignment           no effect              -    0.07309 deg    0.29
+  Sustainer thrust offset           no effect              -   0.006537 m      0.85
+  Sustainer CG offset               no effect              -  0.0003644 m     -0.21
+  Sustainer product of inertia      no effect              -  2.312e-05 kg m²   -0.16
+
+EVENTS (NOMINAL FLIGHT)
+------------------------------------------------------------------------------------------------------------
+  T+    3.09 s   Burnout
+  T+   41.70 s   Apogee
+  T+   41.71 s   Apogee chute
+  T+  223.83 s   Main chute
+
+NOSECONE AND FINS, EACH ALONE IN DATCOM (NOMINAL FLIGHT)
+------------------------------------------------------------------------------------------------------------
+  Peak nosecone drag 428.1 N at 2.66 s, Mach 4.23; CP 0.2483 m from the nose tip
+  Peak fin set drag 341.2 N (85.31 per fin) at 2.72 s, Mach 4.27; CP 1.618 m from the nose tip
+
+WEATHER
+------------------------------------------------------------------------------------------------------------
+  Open-Meteo forecast at 40.8707, -119.1069, 13:00 UTC
+  day                   surface wind         gust at the launch hour   runs
+  2026-09-16      0.7 m/s from 158 deg    2.4 m/s from 139 deg at 13:00      5   nominal flight
+  2026-09-15      0.2 m/s from  50 deg    0.3 m/s from  77 deg at 13:00      7
+  2026-09-17      1.6 m/s from 219 deg    7.9 m/s from 211 deg at 13:00      6
+  2026-09-14      1.1 m/s from  39 deg    4.5 m/s from  61 deg at 13:00      4
+  2026-09-18      1.6 m/s from 238 deg    4.5 m/s from 232 deg at 13:00      4
+  2026-09-13      3.3 m/s from 329 deg    6.3 m/s from 335 deg at 13:00      3
+  2026-09-19      0.6 m/s from 275 deg    1.9 m/s from 260 deg at 13:00      5
+  2026-09-12      0.8 m/s from 212 deg    1.5 m/s from 241 deg at 13:00      6
+  2026-09-20      0.5 m/s from 130 deg    0.7 m/s from 203 deg at 13:00      9
+  2026-09-11      0.8 m/s from 236 deg    1.6 m/s from 217 deg at 13:00     11
+  2026-09-21      0.5 m/s from 245 deg    1.4 m/s from 257 deg at 13:00      4
+  Each day is a whole forecast wind profile; the gust is the 10 m forecast for the launch hour, used only for the rail exit AoA in gust.
+
+MONTE CARLO INPUTS
+------------------------------------------------------------------------------------------------------------
+  These 10 change from run to run, everything else is fixed
+                             nominal     sigma      lowest      mean   highest   (as drawn)
+  Sustainer impulse              100         2       94.44     100.2     104.9  %
+  Sustainer dry mass             100         2       95.94      99.9     104.8  %
+  Sustainer fin cant               0      0.05     -0.1165  0.003696   0.09092  deg
+  Launch angle                 89.05       0.5       88.23        89     89.79  deg
+  Heading                         71       180      -104.2     67.29     249.3  deg
+  Sustainer fin alignment          0      0.05     -0.1169 -0.001716    0.1319  deg, each panel
+  Sustainer thrust offset          0   0.00254   -0.006095-0.0001801  0.006166  m, each axis
+  Sustainer CG offset       0.001524  0.000127  -0.0003488-3.871e-07 0.0002727  m, each axis, off the nominal
+  Sustainer product of inertia 0.0003423 7.316e-06  -1.768e-05 9.558e-07 2.299e-05  kg m², each axis, off the nominal
+  Forecast day            2026-09-16   one of the 11 days above, picked at random

@@ -120,12 +120,10 @@
   <MachAlt />
   <SimulationList>
     <Simulation>
-      <SustainerEngine>N3364  (X)</SustainerEngine>
-      <SustainerLaunchWt>20.03</SustainerLaunchWt>
+      <SustainerLaunchWt>18.73</SustainerLaunchWt>
       <SustainerNozzleDiameter>2.5</SustainerNozzleDiameter>
       <SustainerCG>41.43</SustainerCG>
       <SustainerIgnitionDelay>15</SustainerIgnitionDelay>
-      <Booster1Engine>O8220  (X)</Booster1Engine>
       <Booster1LaunchWt>71.34</Booster1LaunchWt>
       <Booster1SeparationDelay>0</Booster1SeparationDelay>
       <Booster1IgnitionDelay>0</Booster1IgnitionDelay>
@@ -138,9 +136,9 @@
       <Booster2NozzleDiameter>0</Booster2NozzleDiameter>
       <IncludeBooster2>False</IncludeBooster2>
       <FlightTime>0</FlightTime>
-      <TimetoApogee>188.4676</TimetoApogee>
-      <MaxAltitude>477283.1</MaxAltitude>
-      <MaxVelocity>6171.125</MaxVelocity>
+      <TimetoApogee>0</TimetoApogee>
+      <MaxAltitude>0</MaxAltitude>
+      <MaxVelocity>0</MaxVelocity>
       <OptimumWt>0</OptimumWt>
       <OptimumMaxAlt>0</OptimumMaxAlt>
     </Simulation>
