@@ -64,7 +64,7 @@
         <SweepDistance>5.5</SweepDistance>
         <TipChord>5</TipChord>
         <Thickness>0.157</Thickness>
-        <LERadius>0.01</LERadius>
+        <LERadius>0.02</LERadius>
         <Location>9.125</Location>
         <AirfoilSection>Hexagonal</AirfoilSection>
         <FX1>1.07</FX1>
@@ -155,9 +155,9 @@
       <Booster2NozzleDiameter>0</Booster2NozzleDiameter>
       <IncludeBooster2>False</IncludeBooster2>
       <FlightTime>0</FlightTime>
-      <TimetoApogee>84.66914</TimetoApogee>
-      <MaxAltitude>117151</MaxAltitude>
-      <MaxVelocity>4420.219</MaxVelocity>
+      <TimetoApogee>82.36865</TimetoApogee>
+      <MaxAltitude>111895.5</MaxAltitude>
+      <MaxVelocity>4398.335</MaxVelocity>
       <OptimumWt>0</OptimumWt>
       <OptimumMaxAlt>0</OptimumMaxAlt>
     </Simulation>
